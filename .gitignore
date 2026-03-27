@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+build/
+dist/
+*.egg-info/
+
+# --- Project Specifics ---
+# Do not track the local copy of Poppler
+lib/poppler-*/
+
+# Do not track your generated knowledge base (unless you want it shared)
+# configs/knowledge_base.json
+
+# --- Data & Output ---
+# Ignore raw PDFs and extracted CSVs/MDs to keep repo size small
+data/raw_scans/
+extracted/
+debug/
+output_master.csv
+*.csv
+*.pdf
+*.md
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs ---
+.vscode/
+.idea/

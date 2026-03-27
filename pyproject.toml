@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aheramator"
+version = "0.1.0"
+description = "A pipeline for converting scanned AHERA tables to structured data."
+authors = [
+    {name = "M. Silberstein"}
+]
+dependencies = [
+    "pandas",
+    "numpy",
+    "opencv-python",
+    "pillow",
+    "docling",
+    "pyyaml",
+    "pydantic"
+]
+
+[project.scripts]
+# This maps the command to the function: "command-name = module.path:function"
+ahera-clean = "scripts.verify_cleanup:main"
+ahera-run = "main:run"

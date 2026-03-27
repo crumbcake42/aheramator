@@ -1,0 +1,28 @@
+# Top-level AppConfig fields
+test_path: "C:/Users/msilberstein/Documents/AHERA_Project"
+
+# Maps to SectioningConfig
+sectioning:
+  width_div: 8
+  min_height: 80
+  proximity_thresh: 100
+  # Maps to SectioningDebugConfig
+  debug:
+    enabled: true
+    base_dir: "debug/sections"
+    preview_sections: true
+
+# Maps to DeskewConfig
+deskew:
+  kernel_width: 150
+  active: true
+  # Maps to DeskewDebugConfig
+  debug:
+    enabled: false
+    base_dir: "debug/deskew"
+
+# Paths for the validation engine
+paths:
+  poppler_path: "lib/poppler-25.12.0/Library/bin"
+  knowledge_base: "configs/knowledge_base.json"
+  master_output: "output/master_ahera_data.csv"
